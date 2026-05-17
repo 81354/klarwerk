@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Barrierefreiheit — Klarwerk</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-barrierefreiheit">
+  <a class="skip-link" href="#main">Zum Hauptinhalt</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/klarwerk-logo.svg" alt="Klarwerk Logo" width="160" height="48">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menü</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="produkt.html">Produkt</a></li>
+          <li><a href="preise.html">Preise</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html" aria-current="page">Barrierefreiheit</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="medien-lizenzen.html">Medien</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="container">
+    <h1>Barrierefreiheitserklärung</h1>
+    <p class="lead">Ziel: Die Website strebt die Einhaltung der WCAG 2.2 AA an. Diese Erklärung beschreibt umgesetzte Maßnahmen und bekannte Einschränkungen.</p>
+    <section>
+      <h2>Umgesetzte Maßnahmen</h2>
+      <ul>
+        <li>Semantisches HTML5 mit logischer Überschriftenhierarchie</li>
+        <li>Skip-Link „Zum Hauptinhalt“, nur sichtbar bei Tastaturfokus</li>
+        <li>Sichtbare Fokus-Indikatoren für alle interaktiven Elemente</li>
+        <li>Tastaturbedienbare Navigation und Formulare</li>
+        <li>Ausreichende Farbkontraste für Text und Buttons</li>
+        <li>Labels für alle Formularfelder und aussagekräftige Hilfetexte</li>
+        <li>Alt-Texte für alle Bilder/SVGs</li>
+        <li>Responsive Layouts und skalierbare Schriftgrößen</li>
+        <li>Unterstützung für prefers-reduced-motion</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Bekannte Einschränkungen</h2>
+      <p>Das Dashboard und das Kontaktformular sind im Demo-Projekt vereinfacht. In einer Produktionsumgebung wären zusätzliche Prüfungen, ARIA-Rollen und automatisierte Tests sinnvoll.</p>
+    </section>
+    <section>
+      <h2>Feedback</h2>
+      <p>Bitte melden Sie Barrierefreiheits-Probleme an: <a href="mailto:barrierefreiheit@klarwerk.example">barrierefreiheit@klarwerk.example</a></p>
+      <p>Datum der Erklärung: 2026</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand-footer"><img src="assets/img/klarwerk-logo.svg" alt="Klarwerk Logo" class="logo-footer"></a>
+      </div>
+      <nav aria-label="Footer-Navigation">
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="medien-lizenzen.html">Medien</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-note">© 2026 Klarwerk Software GmbH</div>
+  </footer>
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
